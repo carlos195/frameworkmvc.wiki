@@ -1,3 +1,5 @@
+La capa modelo la cual interactua con la base de datos consta de las siguientes funciones para la administración de la base de datos
+
 La función query realiza la consulta del parámetro $query a la base de datos:
 
 **function query($query)**
